@@ -42,11 +42,13 @@ credit-card-default-prediction/
 └── requirements.txt
 
 ---
+## author name
+Vaishno Das
 
 ## Installation
 
 Clone the repository:
 
 ```bash
-## Author
-Vaishno Das
+
+https://github.com/Vaishno-das/credit-card-deafult-prediction
